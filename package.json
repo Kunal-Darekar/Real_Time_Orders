@@ -1,0 +1,20 @@
+{
+  "name": "realtime-orders",
+  "version": "1.0.0",
+  "description": "Real-time order updates via PostgreSQL LISTEN/NOTIFY + WebSockets",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["realtime", "websocket", "postgresql", "listen-notify"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "pg": "^8.21.0",
+    "socket.io": "^4.8.3"
+  }
+}
